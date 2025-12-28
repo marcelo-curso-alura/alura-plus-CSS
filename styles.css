@@ -1,10 +1,10 @@
 :root {
-    --branco-principal: #ffffff;
-    --cinza-secundario: #c0c0c0;
-    --botao-azul: #167bf7;
-    --cor-de-fundo: #00030c;
+    --branco-principal: #FFFFFF;
+    --cinza-secundario: #C0C0C0;
+    --botao-azul: #167BF7;
+    --cor-de-fundo: #00030C;
     --fonte-principal: 'Inter';
-    --botao-azul-efeito: #3c92fa;   
+    --botao-azul-efeito: #3c92fa;
 }
 
 body {
@@ -28,45 +28,35 @@ body {
     text-align: center;
 }
 
-.secundario {
-   align-items: center;
-   margin: 0 10em;
-}
-
-.secundario__imagem {
-   width: 80%;
-}
-
 .container {
+    height: 100vh;
     display: grid;
     grid-template-columns: 50% 50%;
-    height: 100vh;
 }
 
 .container__botao {
-    display: block;
     background-color: var(--botao-azul);
     border-radius: 5px;
-    color: var(--branco-principal);
-    text-decoration: none;
     padding: 1em;
+    color: var(--branco-principal);
+    display: block;
+    text-decoration: none;
     margin-bottom: 1em;
 }
 
 .botao_secundario {
     background-color: transparent;
-    border: 2px solid var(--branco-principal);
-    border-color: var(--branco-principal);
-}
-
-.container__titulo {
-    font-size: 28px;
-    font-weight: 700;
+    border: 2px solid var(--branco-principal)
 }
 
 .container__aviso {
     font-size: 12px;
     color: var(--cinza-secundario);
+}
+
+.container__titulo {
+    font-size: 28px;
+    font-weight: 700;
 }
 
 .container__imagem {
@@ -77,8 +67,13 @@ body {
     margin: 0 6em;
 }
 
-.container__descricao {
-    padding: 2em;
+.secundario__imagem {
+    width: 80%;
+}
+
+.secundario {
+    align-items: center;
+    margin: 0 10em;
 }
 
 .descricao__titulo {
@@ -97,8 +92,8 @@ body {
     margin-top: 1em;
 }
 
-.dispositivos {
-    text-align: center;
+.container__descricao {
+    padding: 2em;
 }
 
 .dispositivos__lista {
@@ -106,6 +101,10 @@ body {
     justify-content: center;
     list-style-type: none;
     margin: 5em 0;
+}
+
+.dispositivos {
+    text-align: center;
 }
 
 .dispositivos__titulo {
@@ -123,10 +122,6 @@ body {
     margin: 5em 3em;
 }
 
-.rodape__logo {
-
-}
-
 .rodape__lista {
     display: flex;
     justify-content: center;
@@ -135,8 +130,8 @@ body {
 }
 
 .lista__link a{
-    color: var(--branco-principal);
     text-decoration: none;
+    color: var(--branco-principal);
     margin-left: 1em;
 }
 
